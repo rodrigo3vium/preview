@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://rodrigo3vium.github.io/preview/espaco-jb/sitemap.xml
