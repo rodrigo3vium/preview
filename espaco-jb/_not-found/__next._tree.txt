@@ -1,4 +1,4 @@
 :HL["/preview/espaco-jb/_next/static/chunks/3lpxmw0mxw8ro.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"0BxG1WnoFKeHjEjkWr_l3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"tj7MfT2SPn0tdHEUhLeJ6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
